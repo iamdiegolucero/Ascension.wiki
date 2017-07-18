@@ -61,7 +61,7 @@ _planing your game_
 * Tuesday: Start drafting
   * ~~Begin prototype in Keynote [*1 hour*]~~
   * ~~Show basic behavior with scrolling platform, jumping, moving left and right, and death. [*1.0 Hours*]~~
-  * Setup a properly scaled game scene with primitives and one test platform [*1 hour*]
+  * ~~Setup a properly scaled game scene with primitives and one test platform [*1 hour*]~~
   * Code connect all primitives [*1 Hour*]
 
 * Wednesday: Continue coding, have swiping mechanics done
