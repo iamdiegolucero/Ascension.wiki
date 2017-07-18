@@ -59,6 +59,11 @@ The user properly use the controls, and the platforms scroll down infinitely. Th
 #### Week 1
 _planing your game_
 * Tuesday: Start drafting
+  * Begin prototype in Keynote [*1 hour*]
+  * Show basic behavior with scrolling platform, jumping, moving left and right, and death. [*2.5 Hours*]
+  * Setup a properly scaled game scene with primitives and one test platform [*1 hour*]
+  * Code connect all primitives [*1 Hour*]
+
 * Wednesday: Begin coding, have swiping mechanics done
 * Thursday: Build platforms and begin making them scroll down
 * Friday: Finish platform scrolling and begin tweaking
