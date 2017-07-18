@@ -58,23 +58,19 @@ The user properly use the controls, and the platforms scroll down infinitely. Th
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Tuesday: Start drafting
+* Wednesday: Begin coding, have swiping mechanics done
+* Thursday: Build platforms and begin making them scroll down
+* Friday: Finish platform scrolling and begin tweaking
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
 * [goals for the week, should be finishing all core gameplay]
 
-#### Week 5
-_starting the polish_
-* [goals for the week]
+#### Week 3
+* [goals for the week, should be finished with polish and bug fixing]
 
-#### Week 6
+#### Week 4
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
