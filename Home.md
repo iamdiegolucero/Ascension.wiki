@@ -71,8 +71,8 @@ _planing your game_
   * ~~Start scrolling platformers and random platform generation [*1 Hour*]~~
 * Thursday: Build platforms and begin making them scroll down
   * ~~Have the platforms properly scroll down and delete when they are below a certain point[*1 hour*]~~
-  * The player can jump on the platforms, goes down with the platforms and can't infinitely go up [*2 hours*]
-  * Start tweaking physics [*1 Hour*]
+  * ~The player can jump on the platforms, goes down with the platforms and can't infinitely go up [*2 hours*]~
+  * ~Start tweaking physics [*1 Hour*]~
 
 * Friday: Begin tweaking
   * Tweak physics [3 hours]
