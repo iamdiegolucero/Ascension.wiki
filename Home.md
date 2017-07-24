@@ -75,19 +75,50 @@ _planing your game_
   * ~Start tweaking physics [*1 Hour*]~
 
 * Friday: Begin tweaking
-  * Tweak physics [3 hours]
-  * Add graphics [2 hours]
+  * ~Tweak physics [4 hours]~
+
 
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing all core gameplay]
-
+* Monday
+  * Add score (most likely time or possibly number of platforms survived) [1/2 an hour]
+  * Create a main menu w/ a play button and intro animation [1 1/2 hour]
+  * Implement high scores and a high score table [2 hours]
+* Tuesday 
+  * Add monsters that can come down from the sky or come up from the ground [1 1/2 hours]
+  * Add coins that can randomly spawn on the platform [1 hours]
+  * Add graphics [2 hours]
+* Wednesday
+  * Add running and jumping animations [2 hours]
+  * Add death animation [1 hour]
+  * Add scrolling background [1 hour]
+* Thursday
+  * Clean up code [1 hour]
+  * Add shooting mechanic and monsters spawning (The rest of the day)
+* Friday
+  * Bug fixing and general tweaking [2 hours]
+  * User feedback and possible beginning of implementation based of off that
 #### Week 3
-* [goals for the week, should be finished with polish and bug fixing]
+* I would like to ship to the App Store by Tuesday and see what kind of a response I get on the game
+
+* Monday
+  * Implementation of last Friday's feedback [4 hours]
+* Tuesday
+  * Try to get connected to Game Center on my game [2 hours]
+  * Begin implementation of unlockable characters mechanic with a slots-mechanic [2 hours]
+* Wednesday
+  * Finish unlockable characters [1 hour]
+  * Create at least 10 more characters (they can all just be reskins of the same animations)[2 1/2 hours] 
+* Thursday
+  * Add a character select screen that only shows unlocked characters [2 hours]
+  * Add a few achievements [rest of the day]
+* Friday
+  * Bug fixing and general tweaking [2 hours]
+  * User feedback and possible beginning of implementation based of off that
 
 #### Week 4
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* I would like to be in a situation where I can spend all of week 4 polishing and simply making my game better to get ready for demo day
 
 [Back to top ^](#)
