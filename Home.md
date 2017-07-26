@@ -66,7 +66,7 @@ _planing your game_
 
 * Wednesday: Continue coding, have swiping mechanics done
   * ~~Be able to move left and right when swiping in corresponding direction [*2 hours*]~~
-  * ~~Have teleporting mechanism working [*45 Minutes*]
+  * ~~Have teleporting mechanism working [*45 Minutes*]~
   * ~~Be able to jump up when swiping up and double jump when you double swipe [*1 hours*]~~
   * ~~Start scrolling platformers and random platform generation [*1 Hour*]~~
 * Thursday: Build platforms and begin making them scroll down
@@ -82,22 +82,22 @@ _planing your game_
 #### Week 2
 _finishing a playable build_
 * Monday
-  * Add score (most likely time or possibly number of platforms survived) [1/2 an hour]
-  * Create a main menu w/ a play button and intro animation [1 1/2 hour]
-  * Implement high scores and a high score table [2 hours]
+  * ~Add score (most likely time or possibly number of platforms survived) [4/12 hours]~
+  * Implement high scores and a high score table [unfinished]
 * Tuesday 
   * Add monsters that can come down from the sky or come up from the ground [1 1/2 hours]
-  * Add coins that can randomly spawn on the platform [1 hours]
-  * Add graphics [2 hours]
+  * ~Create a main menu w/ a play button and intro animation [1 hour]~
 * Wednesday
   * Add running and jumping animations [2 hours]
   * Add death animation [1 hour]
   * Add scrolling background [1 hour]
 * Thursday
   * Clean up code [1 hour]
+   * Add graphics [2 hours]
   * Add shooting mechanic and monsters spawning (The rest of the day)
 * Friday
-  * Bug fixing and general tweaking [2 hours]
+  * Bug fixing and general tweaking [1 hours]
+  * Add coins that can randomly spawn on the platform [1 1/2 hour]
   * User feedback and possible beginning of implementation based of off that
 #### Week 3
 * I would like to ship to the App Store by Tuesday and see what kind of a response I get on the game
