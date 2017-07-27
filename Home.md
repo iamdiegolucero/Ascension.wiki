@@ -92,9 +92,7 @@ _finishing a playable build_
   * Add death animation [1 hour]
   * Add scrolling background [1 hour]
 * Thursday
-  * Clean up code [1 hour]
-   * Add graphics [2 hours]
-  * Add shooting mechanic and monsters spawning (The rest of the day)
+  * CATCH UP ON CODE [All day]
 * Friday
   * Bug fixing and general tweaking [1 hours]
   * Add coins that can randomly spawn on the platform [1 1/2 hour]
